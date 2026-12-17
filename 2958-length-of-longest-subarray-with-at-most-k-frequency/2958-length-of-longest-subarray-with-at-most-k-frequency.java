@@ -1,20 +1,17 @@
 class Solution {
     public int maxSubarrayLength(int[] nums, int k) {
-        Map<Integer, Integer> freq = new HashMap<>();
-        int left = 0;
-        int maxLen = 0;
-        
-        for (int right = 0; right < nums.length; right++) {
-            freq.merge(nums[right], 1, Integer::sum);
-            
-            while (freq.get(nums[right]) > k) {
-                freq.merge(nums[left], -1, Integer::sum);
-                left++;
-            }
-            
-            maxLen = Math.max(maxLen, right - left + 1);
+       int n = nums.length;
+       Map<Integer, Integer> mp = new HashMap<>();
+       int i = 0;
+       int maxlen = 0;
+       for(int j = 0 ; j < n; j++){
+        mp.put(nums[j], mp.getOrDefault(nums[j], 0) + 1);
+        while(mp.get(nums[j]) > k){
+            mp.put(nums[i], mp.get(nums[i]) - 1);
+            i++;
         }
-        
-        return maxLen;
+        maxlen = Math.max(maxlen, j - i + 1);
+       } 
+       return maxlen;
     }
 }
