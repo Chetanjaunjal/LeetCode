@@ -519,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/Chetanjaunjal/LeetCode/tree/master/0223-rectangle-area) |
 | [0233-number-of-digit-one](https://github.com/Chetanjaunjal/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0263-ugly-number](https://github.com/Chetanjaunjal/LeetCode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Chetanjaunjal/LeetCode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Chetanjaunjal/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/Chetanjaunjal/LeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Chetanjaunjal/LeetCode/tree/master/0441-arranging-coins) |
@@ -1015,4 +1016,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Chetanjaunjal/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Chetanjaunjal/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
